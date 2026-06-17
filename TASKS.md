@@ -6,11 +6,11 @@
 * Confirmed Markdown-based content editing
 * Confirmed page set and navigation grouping
 * Scaffolded the static website project
+* Built the shared layout and navigation
 
 
 ## Tasks
 
-* Build the shared layout and navigation
 * Create the home page structure
 * Create the contact page structure
 * Create the product page template

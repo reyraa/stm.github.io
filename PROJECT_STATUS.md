@@ -2,7 +2,7 @@
 
 ## Current Status
 
-The static website scaffold is complete.
+The shared layout and navigation pass is complete.
 
 The project is now defined as:
 
@@ -34,4 +34,4 @@ The project is now defined as:
 
 ## Next Milestone
 
-Build the shared layout and navigation polish, then continue refining the page content structure.
+Create the home page structure, then continue refining the page content structure.
