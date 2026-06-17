@@ -5,11 +5,11 @@
 * Confirmed GitHub Pages hosting target
 * Confirmed Markdown-based content editing
 * Confirmed page set and navigation grouping
+* Scaffolded the static website project
 
 
 ## Tasks
 
-* Scaffold the static website project
 * Build the shared layout and navigation
 * Create the home page structure
 * Create the contact page structure

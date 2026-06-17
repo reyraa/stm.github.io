@@ -2,7 +2,7 @@
 
 ## Current Status
 
-Planning is complete for the website structure and content model.
+The static website scaffold is complete.
 
 The project is now defined as:
 
@@ -34,4 +34,4 @@ The project is now defined as:
 
 ## Next Milestone
 
-Create the website scaffold and content folders so the team can begin writing page copy in Markdown.
+Build the shared layout and navigation polish, then continue refining the page content structure.
