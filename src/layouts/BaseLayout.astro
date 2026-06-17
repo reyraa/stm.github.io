@@ -1,0 +1,60 @@
+---
+import '../styles/global.css';
+
+const {
+  title = 'STM Group | International Trade & Sourcing',
+  description = 'STM Group is an international business company with product pages for dates, pistachio, fruit syrups, and tobacco.',
+} = Astro.props;
+
+const pathname = Astro.url.pathname;
+const productLinks = [
+  { href: '/products/dates/', label: 'Dates' },
+  { href: '/products/pistachio/', label: 'Pistachio' },
+  { href: '/products/fruit-syrups/', label: 'Fruit Syrups' },
+  { href: '/products/tobacco/', label: 'Tobacco' },
+];
+
+const isActive = (href: string) => pathname === href || pathname === href.replace(/\/$/, '');
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand-block">
+        <a class="brand-mark" href="/">STM Group</a>
+        <p>International trade and sourcing</p>
+      </div>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class:list={['nav-link', isActive('/') && 'active']} href="/">Home</a>
+        <div class="nav-group">
+          <span class="nav-group-label">Products</span>
+          <div class="nav-group-links">
+            {productLinks.map((link) => (
+              <a class:list={['nav-link', isActive(link.href) && 'active']} href={link.href}>
+                {link.label}
+              </a>
+            ))}
+          </div>
+        </div>
+        <a class:list={['nav-link', isActive('/contact/') && 'active']} href="/contact/">Contact</a>
+      </nav>
+    </header>
+
+    <main class="site-main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <p>STM Group — built for GitHub Pages and Markdown editing.</p>
+    </footer>
+  </body>
+</html>
+
