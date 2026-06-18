@@ -7,6 +7,7 @@ const {
 } = Astro.props;
 
 const pathname = Astro.url.pathname;
+const isHome = pathname === '/' || pathname === '';
 const currentYear = new Date().getFullYear();
 const productLinks = [
   { href: '/products/dates/', label: 'Dates' },
@@ -37,7 +38,7 @@ const isActive = (href: string) => pathname === href || pathname === href.replac
       rel="stylesheet"
     />
   </head>
-  <body>
+  <body class:list={['site-body', isHome && 'is-home']}>
     <a class="skip-link" href="#content">Skip to content</a>
 
     <header class="site-header">
