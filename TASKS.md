@@ -7,6 +7,7 @@
 * Confirmed page set and navigation grouping
 * Scaffolded the static website project
 * Built the shared layout and navigation
+* Improved the header and footer UI
 
 
 ## Tasks
