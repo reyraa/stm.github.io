@@ -412,7 +412,7 @@ img {
 }
 
 .site-main {
-  padding-top: clamp(8rem, 9vw, 9rem);
+  padding-top: var(--page-top-space);
   padding-bottom: 3rem;
 }
 

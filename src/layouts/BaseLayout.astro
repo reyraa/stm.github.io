@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { withBase } from '../lib/withBase';
+import { withBase, isHome } from '../lib/tools';
 
 const {
   title = 'STM Group | International Trade & Sourcing',
@@ -8,7 +8,7 @@ const {
 } = Astro.props;
 
 const pathname = Astro.url.pathname;
-const isHome = pathname === '/' || pathname === '';
+const isHomePath = isHome(pathname);
 const currentYear = new Date().getFullYear();
 const productLinks = [
   { href: '/products/dates/', label: 'Dates' },
@@ -42,7 +42,7 @@ const isActive = (href: string) => {
       rel="stylesheet"
     />
   </head>
-  <body class:list={['site-body', isHome && 'is-home']}>
+  <body class:list={['site-body', isHomePath && 'is-home']}>
     <a class="skip-link" href="#content">Skip to content</a>
 
     <header class="site-header">
