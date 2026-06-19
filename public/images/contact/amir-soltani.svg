@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Amir Soltani portrait illustration</title>
+  <desc id="desc">A stylized portrait illustration for the STM Group contact page.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="100%" stop-color="#eef4fa"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#123a67"/>
+      <stop offset="100%" stop-color="#e7a457"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <circle cx="690" cy="190" r="130" fill="#123a67" opacity=".14"/>
+  <circle cx="190" cy="980" r="220" fill="#e7a457" opacity=".13"/>
+  <path d="M0 900c120-65 205-60 320 0s205 78 310 20 160-77 270-28v308H0Z" fill="#123a67" opacity=".08"/>
+  <rect x="100" y="120" width="700" height="960" rx="88" fill="#ffffff" stroke="#d8e1ec"/>
+  <path d="M190 362c0-108 88-196 200-196s200 88 200 196c0 61-27 115-69 151v88H258v-88c-42-36-68-90-68-151Z" fill="#dfe8f3"/>
+  <path d="M268 394c0-93 78-170 172-170s172 77 172 170c0 32-8 62-23 89l-6 11H297l-5-11c-16-27-24-57-24-89Z" fill="#d9b18a"/>
+  <path d="M255 742c0-95 76-171 170-171h50c94 0 170 76 170 171v110H255Z" fill="url(#accent)"/>
+  <path d="M345 402c0-32 26-58 58-58s58 26 58 58-26 58-58 58-58-26-58-58Zm170 0c0-32 26-58 58-58s58 26 58 58-26 58-58 58-58-26-58-58Z" fill="#123a67"/>
+  <path d="M403 485c27 18 65 18 92 0" stroke="#ac7a52" stroke-width="10" stroke-linecap="round"/>
+  <path d="M304 334c16-69 68-108 147-108 84 0 151 44 186 126-29-20-68-33-109-33-69 0-123 12-171 46-27-18-39-25-53-31Z" fill="#123a67"/>
+  <path d="M321 346c14-48 58-76 131-76 72 0 126 28 159 88-29-12-64-17-103-17-76 0-128 9-187 5Z" fill="#1d4f87" opacity=".55"/>
+  <rect x="160" y="900" width="580" height="110" rx="55" fill="#f3f7fc"/>
+  <text x="450" y="940" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="42" font-weight="700" fill="#123a67">Amir Soltani</text>
+  <text x="450" y="987" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="24" fill="#5c6b82">Operations Lead</text>
+</svg>

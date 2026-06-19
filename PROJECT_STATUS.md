@@ -11,6 +11,8 @@ The project is now defined as:
 * edited through Markdown and image files in the repository
 * organized around Home, Products, and Contact navigation
 
+The contact page is now an Astro page with a dark-blue, photo-led layout.
+
 ## Confirmed Pages
 
 * Home
@@ -26,6 +28,9 @@ The project is now defined as:
 * multiple text sections per product page
 * dedicated photos per section or page
 * team/company photos on the contact page
+* regional office contact blocks with city maps
+* centralized email contact section
+* contact page styles in Astro rather than Markdown
 
 ## Visual Direction
 
@@ -34,4 +39,4 @@ The project is now defined as:
 
 ## Next Milestone
 
-Create the home page structure, then continue refining the page content structure.
+Create the product page template, then continue refining the page content structure.

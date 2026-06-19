@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" role="img" aria-labelledby="title desc">
+  <title id="title">Hamburg map card</title>
+  <desc id="desc">A small stylized map card that highlights Hamburg, Germany.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="100%" stop-color="#edf4fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="420" rx="30" fill="#123a67"/>
+  <path d="M55 95h590M55 160h590M55 225h590M55 290h590" stroke="rgba(255,255,255,.18)" stroke-width="4"/>
+  <path d="M120 55v310M230 55v310M340 55v310M450 55v310M560 55v310" stroke="rgba(255,255,255,.18)" stroke-width="4"/>
+  <path d="M125 250c45-35 80-50 132-44s80 40 128 37 86-35 142-29 100 34 153 22" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".88"/>
+  <path d="M85 110c35 22 69 35 105 39s64 2 103-10 80-17 119-10 80 27 121 28 89-8 139-39" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+  <circle cx="348" cy="190" r="18" fill="#ffffff"/>
+  <path d="M348 223c-16-23-28-39-28-57 0-17 12-32 28-32s28 15 28 32c0 18-12 34-28 57Z" fill="#ffffff"/>
+  <text x="350" y="350" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Hamburg</text>
+  <text x="350" y="385" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="22" fill="rgba(255,255,255,.86)">Germany</text>
+</svg>

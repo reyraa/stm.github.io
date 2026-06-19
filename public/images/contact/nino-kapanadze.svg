@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Nino Kapanadze portrait illustration</title>
+  <desc id="desc">A stylized portrait illustration for the STM Group contact page.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f7fbff"/>
+      <stop offset="100%" stop-color="#edf3fb"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#123a67"/>
+      <stop offset="100%" stop-color="#e7a457"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <circle cx="215" cy="210" r="135" fill="#123a67" opacity=".13"/>
+  <circle cx="700" cy="940" r="225" fill="#e7a457" opacity=".12"/>
+  <path d="M0 910c110-74 204-74 320-12s229 69 302 23 148-86 278-31v320H0Z" fill="#123a67" opacity=".08"/>
+  <rect x="100" y="120" width="700" height="960" rx="88" fill="#ffffff" stroke="#d8e1ec"/>
+  <path d="M190 360c0-110 90-198 202-198s202 88 202 198c0 60-26 113-67 149v90H257v-90c-41-36-67-89-67-149Z" fill="#dfe8f3"/>
+  <path d="M270 394c0-96 76-174 170-174s170 78 170 174c0 31-8 60-22 86l-6 12H298l-6-12c-14-26-22-55-22-86Z" fill="#e2b58f"/>
+  <path d="M255 742c0-95 76-171 170-171h50c94 0 170 76 170 171v110H255Z" fill="url(#accent)"/>
+  <path d="M345 402c0-32 26-58 58-58s58 26 58 58-26 58-58 58-58-26-58-58Zm170 0c0-32 26-58 58-58s58 26 58 58-26 58-58 58-58-26-58-58Z" fill="#123a67"/>
+  <path d="M403 485c27 18 65 18 92 0" stroke="#b48157" stroke-width="10" stroke-linecap="round"/>
+  <path d="M300 341c13-63 58-101 138-101 85 0 151 44 188 126-24-18-63-30-107-30-71 0-128 18-173 51-17-23-28-35-46-46Z" fill="#123a67"/>
+  <path d="M318 352c14-50 57-80 132-80 75 0 128 29 159 90-27-13-62-19-101-19-76 0-128 13-190 9Z" fill="#1d4f87" opacity=".55"/>
+  <rect x="160" y="900" width="580" height="110" rx="55" fill="#f3f7fc"/>
+  <text x="450" y="940" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="42" font-weight="700" fill="#123a67">Nino Kapanadze</text>
+  <text x="450" y="987" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="24" fill="#5c6b82">Trade Relations Lead</text>
+</svg>

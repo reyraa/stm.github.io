@@ -8,12 +8,12 @@
 * Scaffolded the static website project
 * Built the shared layout and navigation
 * Improved the header and footer UI
-
+* Create the home page structure
+* Create the contact page structure
+* Convert the contact page to Astro
 
 ## Tasks
 
-* Create the home page structure
-* Create the contact page structure
 * Create the product page template
 * Add Markdown content folders for each page
 * Add image folders for each page

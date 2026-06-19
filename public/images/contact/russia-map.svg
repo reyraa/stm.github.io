@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" role="img" aria-labelledby="title desc">
+  <title id="title">Moscow map card</title>
+  <desc id="desc">A small stylized map card that highlights Moscow, Russia.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8fbff"/>
+      <stop offset="100%" stop-color="#edf4fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="420" rx="30" fill="#123a67"/>
+  <path d="M55 95h590M55 160h590M55 225h590M55 290h590" stroke="rgba(255,255,255,.18)" stroke-width="4"/>
+  <path d="M120 55v310M230 55v310M340 55v310M450 55v310M560 55v310" stroke="rgba(255,255,255,.18)" stroke-width="4"/>
+  <path d="M92 135c52 10 100 5 146-16s93-20 136 3 90 29 138 18 89-23 138-12" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".88"/>
+  <path d="M85 250c54-21 102-18 147-4s83 17 122 5 77-31 121-31 92 23 140 18" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+  <circle cx="336" cy="200" r="18" fill="#ffffff"/>
+  <path d="M336 233c-16-23-28-39-28-57 0-17 12-32 28-32s28 15 28 32c0 18-12 34-28 57Z" fill="#ffffff"/>
+  <text x="350" y="350" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Moscow</text>
+  <text x="350" y="385" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="22" fill="rgba(255,255,255,.86)">Russia</text>
+</svg>
