@@ -1,52 +1,65 @@
 ---
-layout: ../../layouts/BaseLayout.astro
+layout: ./product.astro
 title: Dates | STM Group
-description: STM Group dates page with multiple sections and image slots.
+description: STM Group dates page with sourcing, quality, and shipment sections.
+productName: Dates
+summary: Premium date sourcing, grading, and export support for buyers who need dependable supply and careful handling.
+heroImage: /images/placeholder.svg
+heroAlt: Dates product presentation image
+gallery:
+  - src: /images/placeholder.svg
+    alt: Dates product gallery image 1
+  - src: /images/placeholder.svg
+    alt: Dates product gallery image 2
+  - src: /images/placeholder.svg
+    alt: Dates product gallery image 3
+  - src: /images/placeholder.svg
+    alt: Dates product gallery image 4
+highlights:
+  - label: Focus
+    value: Sorting, packing, and export-ready preparation
+  - label: Supply
+    value: Seasonal and repeat buyer programs
+  - label: Logistics
+    value: Ocean and road shipment support
 ---
 
-<section class="hero">
-  <div>
-    <p class="eyebrow">Product page</p>
-    <h1 class="page-title">Dates</h1>
-    <p class="lead">
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. This page can hold multiple paragraphs,
-      section blocks, and dedicated images for dates-related products.
+<section class="section-grid">
+  <article class="info-card">
+    <h2 class="section-heading">Quality</h2>
+    <p>
+      We focus on grading, moisture control, and visual consistency so the product arrives in a condition that matches the intended market.
+      Different grades can be presented for retail, wholesale, and industrial use.
     </p>
-  </div>
-
-  <figure class="hero-media">
-    <img src="/images/placeholder.svg" alt="Dates placeholder image" />
-  </figure>
+  </article>
+  <article class="info-card">
+    <h2 class="section-heading">Experience</h2>
+    <p>
+      Our work in agricultural trade has been built over time through repeat shipping, customer communication, and practical handling knowledge.
+      That experience helps us keep expectations realistic and delivery plans organized.
+    </p>
+  </article>
 </section>
 
-<div class="stack">
-  <section class="content-card">
-    <h2 class="section-heading">Overview</h2>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
-    <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
-  </section>
+<section class="section-grid">
+  <article class="info-card">
+    <h2 class="section-heading">Countries Served</h2>
+    <p>
+      We serve buyers across regional trade corridors and can adapt export documentation, loading schedules, and shipping plans to the destination market.
+      The exact destination mix can vary by season and commercial opportunity.
+    </p>
+  </article>
+  <article class="info-card">
+    <h2 class="section-heading">Shipment Process</h2>
+    <p>
+      Once the product is selected, we coordinate packaging, loading, and dispatch with the goal of keeping the process transparent and efficient.
+      If needed, the page can include extra photos of cellars, trucks, and loading stages for a specific product.
+    </p>
+  </article>
+</section>
 
-  <section class="section-grid">
-    <article class="info-card">
-      <h2 class="section-heading">Selection</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. A short paragraph can describe grades, sourcing, or handling.</p>
-    </article>
-    <article class="info-card">
-      <h2 class="section-heading">Packaging</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Add packaging notes, export details, or product highlights here.</p>
-    </article>
-  </section>
-
-  <section class="content-card">
-    <h2 class="section-heading">Gallery</h2>
-    <div class="section-grid">
-      <figure class="content-image">
-        <img src="/images/placeholder.svg" alt="Dates gallery image 1" />
-      </figure>
-      <figure class="content-image">
-        <img src="/images/placeholder.svg" alt="Dates gallery image 2" />
-      </figure>
-    </div>
-  </section>
-</div>
-
+<section class="section-grid">
+  <figure class="content-image">
+    <img src="/images/placeholder.svg" alt="Dates shipment and handling image" />
+  </figure>
+</section>

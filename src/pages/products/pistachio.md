@@ -1,57 +1,49 @@
 ---
-layout: ../../layouts/BaseLayout.astro
+layout: ./product.astro
 title: Pistachio | STM Group
-description: STM Group pistachio page with dedicated text and image sections.
+description: STM Group pistachio page with sourcing, quality, and gallery sections.
+productName: Pistachio
+summary: Carefully selected pistachios presented with sourcing context, quality notes, and export-ready handling.
+heroImage: "/images/products/pistachio/pistachio-hero.jpg"
+heroAlt: Pistachio product presentation image
+gallery:
+  - src: /images/products/pistachio/pistachio-hero.jpg
+    alt: Pistachio product gallery image 1
+  - src: /images/products/pistachio/pistachio-hero.jpg
+    alt: Pistachio product gallery image 2
+  - src: /images/products/pistachio/pistachio-hero.jpg
+    alt: Pistachio product gallery image 3
+  - src: /images/products/pistachio/pistachio-hero.jpg
+    alt: Pistachio product gallery image 4
+highlights:
+  - label: Origin
+    value: Sourced from established agricultural supply areas
+  - label: Quality
+    value: Size, shell integrity, and visual consistency
+  - label: Use
+    value: Retail, food manufacturing, and wholesale channels
 ---
 
-<section class="hero">
-  <div>
-    <p class="eyebrow">Product page</p>
-    <h1 class="page-title">Pistachio</h1>
-    <p class="lead">
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Use this page for pistachio sourcing,
-      quality notes, processing details, and photography.
+<section class="section-grid">
+  <article class="info-card">
+    <h2 class="section-heading">Quality Standards</h2>
+    <p>
+      We focus on grading, sizing, and defect control so buyers can quickly understand how the product is selected.
+      A future update can list the exact specs, pack formats, or inspection criteria for each batch.
     </p>
-  </div>
-
-  <figure class="hero-media">
-    <img src="/images/placeholder.svg" alt="Pistachio placeholder image" />
-  </figure>
+  </article>
+  <article class="info-card">
+    <h2 class="section-heading">History</h2>
+    <p>
+      Our work in this field comes from long-term commercial relationships and practical knowledge of how to present agricultural products for export.
+      That background helps us speak clearly about product suitability and buyer expectations.
+    </p>
+  </article>
+  <article class="info-card">
+    <h2 class="section-heading">Shipment Process</h2>
+    <p>
+      Depending on the destination, pistachios can be prepared for container shipment or other export arrangements.
+      We can show the loading chain, warehouse environment, or transport photos when a specific product page needs more proof of handling.
+    </p>
+  </article>
 </section>
-
-<div class="stack">
-  <section class="section-grid">
-    <article class="info-card">
-      <h2 class="section-heading">Origin</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. This section can describe origin markets and sourcing context.</p>
-    </article>
-    <article class="info-card">
-      <h2 class="section-heading">Quality</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Add notes about sizing, grading, or processing here.</p>
-    </article>
-  </section>
-
-  <section class="content-card">
-    <h2 class="section-heading">Product story</h2>
-    <p>
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.
-      The page should support several paragraphs and section-level images without changing the layout.
-    </p>
-    <p>
-      Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. A future editor can add more paragraphs directly in Markdown.
-    </p>
-  </section>
-
-  <section class="content-card">
-    <h2 class="section-heading">Gallery</h2>
-    <div class="section-grid">
-      <figure class="content-image">
-        <img src="/images/placeholder.svg" alt="Pistachio gallery image 1" />
-      </figure>
-      <figure class="content-image">
-        <img src="/images/placeholder.svg" alt="Pistachio gallery image 2" />
-      </figure>
-    </div>
-  </section>
-</div>
-

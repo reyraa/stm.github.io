@@ -12,6 +12,7 @@ The project is now defined as:
 * organized around Home, Products, and Contact navigation
 
 The contact page is now an Astro page with a dark-blue, photo-led layout.
+The product page template is now in place as a shared Markdown layout for product storytelling, highlights, and image sections.
 
 ## Confirmed Pages
 
@@ -39,4 +40,4 @@ The contact page is now an Astro page with a dark-blue, photo-led layout.
 
 ## Next Milestone
 
-Create the product page template, then continue refining the page content structure.
+Add Markdown content folders for each page, then continue refining the page content structure.

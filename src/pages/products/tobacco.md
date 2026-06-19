@@ -1,53 +1,55 @@
 ---
-layout: ../../layouts/BaseLayout.astro
+layout: ./product.astro
 title: Tobacco | STM Group
-description: STM Group tobacco page with structured sections and photo slots.
+description: STM Group tobacco page with handling, shipment, and presentation sections.
+productName: Tobacco
+summary: Structured tobacco trade content with room for sourcing notes, export handling, and product photography.
+heroImage: /images/placeholder.svg
+heroAlt: Tobacco product presentation image
+gallery:
+  - src: /images/placeholder.svg
+    alt: Tobacco product gallery image 1
+  - src: /images/placeholder.svg
+    alt: Tobacco product gallery image 2
+  - src: /images/placeholder.svg
+    alt: Tobacco product gallery image 3
+  - src: /images/placeholder.svg
+    alt: Tobacco product gallery image 4
+highlights:
+  - label: Handling
+    value: Careful storage and shipment planning
+  - label: Markets
+    value: Export-focused trade presentation
+  - label: Documentation
+    value: Flexible support for buyer requirements
 ---
 
-<section class="hero">
-  <div>
-    <p class="eyebrow">Product page</p>
-    <h1 class="page-title">Tobacco</h1>
-    <p class="lead">
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. This page supports a clear, editorial
-      presentation with multiple text blocks and dedicated photography.
+<section class="section-grid">
+  <article class="info-card">
+    <h2 class="section-heading">Supply Notes</h2>
+    <p>
+      We can use this area to describe the supply structure, pack types, and the general way the product is organized before shipment.
+      It is also a good place to mention storage or quality-control routines.
     </p>
-  </div>
-
-  <figure class="hero-media">
-    <img src="/images/placeholder.svg" alt="Tobacco placeholder image" />
-  </figure>
+  </article>
+  <article class="info-card">
+    <h2 class="section-heading">History</h2>
+    <p>
+      The company story can be framed here in a way that builds trust without overwhelming the reader.
+      This is useful for any product page where experience in the field matters as much as the product itself.
+    </p>
+  </article>
 </section>
 
-<div class="stack">
-  <section class="section-grid">
-    <article class="info-card">
-      <h2 class="section-heading">Market focus</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Add neutral descriptive copy that suits the business context.</p>
-    </article>
-    <article class="info-card">
-      <h2 class="section-heading">Supply notes</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Use this space for sourcing or distribution details.</p>
-    </article>
-  </section>
-
-  <section class="content-card">
-    <h2 class="section-heading">Product details</h2>
+<section class="section-grid">
+  <article class="info-card callout">
+    <h2 class="section-heading">Shipment Process</h2>
     <p>
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras ultricies ligula sed magna dictum porta.
-      A future update can add more paragraphs, section headings, or photos with no structural changes.
+      For tobacco, shipment photographs can show warehouses, sealed cargo, loading vehicles, and final dispatch.
+      This section can be tailored to the exact level of detail needed for a specific market.
     </p>
-  </section>
-
-  <section class="content-card">
-    <h2 class="section-heading">Gallery</h2>
-    <div class="section-grid">
-      <figure class="content-image">
-        <img src="/images/placeholder.svg" alt="Tobacco gallery image 1" />
-      </figure>
-      <figure class="content-image">
-        <img src="/images/placeholder.svg" alt="Tobacco gallery image 2" />
-      </figure>
-    </div>
-  </section>
-</div>
+  </article>
+  <figure class="content-image">
+    <img src="/images/placeholder.svg" alt="Tobacco shipping image" />
+  </figure>
+</section>

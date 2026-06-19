@@ -11,10 +11,10 @@
 * Create the home page structure
 * Create the contact page structure
 * Convert the contact page to Astro
+* Create the product page template
 
 ## Tasks
 
-* Create the product page template
 * Add Markdown content folders for each page
 * Add image folders for each page
 * Set up GitHub Pages deployment

@@ -1,0 +1,185 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+type Highlight = {
+  label: string;
+  value: string;
+};
+
+type GalleryItem = {
+  src: string;
+  alt: string;
+};
+
+const {
+  title,
+  description,
+  productName,
+  summary,
+  heroImage,
+  heroAlt = `${productName} hero image`,
+  highlights = [],
+  gallery = [],
+} = Astro.props as {
+  title: string;
+  description?: string;
+  productName: string;
+  summary: string;
+  heroImage?: string;
+  heroAlt?: string;
+  highlights?: Highlight[];
+  gallery?: GalleryItem[];
+};
+---
+
+<BaseLayout title={title} description={description}>
+  <div class="product-page">
+    <section class="product-hero" aria-label={productName}>
+      
+      <figure class="product-hero__media">
+        <img class="product-hero__image" src={heroImage} alt={heroAlt} />
+      </figure>
+      <h1>{heroImage}</h1>
+
+      <div class="product-hero__overlay" aria-hidden="true"></div>
+
+      <div class="product-hero__copy">
+        <h1 class="product-hero__title">{productName}</h1>
+        <p class="product-hero__summary">{summary}</p>
+      </div>
+    </section>
+
+    {highlights.length > 0 && (
+      <section class="product-highlights" aria-label={`${productName} highlights`}>
+        <div class="product-highlights__grid">
+          {highlights.map((highlight) => (
+            <dl class="product-highlight">
+              <dt class="product-highlight__label">{highlight.label}</dt>
+              <dd class="product-highlight__value">{highlight.value}</dd>
+            </dl>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <div class="product-content stack">
+      <slot />
+
+      {gallery.length > 0 && (
+        <section class="product-gallery" aria-label={`${productName} gallery`} data-product-gallery>
+          <div class="product-gallery__header">
+            <h2 class="product-gallery__title">Gallery</h2>
+            <p class="product-gallery__note">Swipe on mobile, use the arrows on larger screens.</p>
+          </div>
+
+          <div class="product-gallery__viewport">
+            <button class="product-gallery__arrow product-gallery__arrow--prev" type="button" aria-label="Previous images" data-gallery-prev>
+              <span aria-hidden="true">←</span>
+            </button>
+
+            <div class="product-gallery__track" data-gallery-track>
+              {gallery.map((item, index) => (
+                <figure class="product-gallery__slide" data-gallery-slide>
+                  <div class="product-gallery__frame">
+                    <img src={item.src} alt={item.alt} loading={index > 0 ? 'lazy' : 'eager'} />
+                  </div>
+                </figure>
+              ))}
+            </div>
+
+            <button class="product-gallery__arrow product-gallery__arrow--next" type="button" aria-label="Next images" data-gallery-next>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="product-gallery__dots" data-gallery-dots aria-label="Gallery pagination"></div>
+        </section>
+      )}
+    </div>
+  </div>
+</BaseLayout>
+
+<script type="module">
+  const galleries = document.querySelectorAll('[data-product-gallery]');
+
+  galleries.forEach((gallery) => {
+    const track = gallery.querySelector('[data-gallery-track]');
+    const slides = Array.from(gallery.querySelectorAll('[data-gallery-slide]'));
+    const prevButton = gallery.querySelector('[data-gallery-prev]');
+    const nextButton = gallery.querySelector('[data-gallery-next]');
+    const dots = gallery.querySelector('[data-gallery-dots]');
+
+    if (!track || slides.length === 0 || !prevButton || !nextButton || !dots) {
+      return;
+    }
+
+    let activeIndex = 0;
+
+    const setActive = (index) => {
+      activeIndex = Math.max(0, Math.min(index, slides.length - 1));
+
+      dots.querySelectorAll('button').forEach((button, buttonIndex) => {
+        const isActive = buttonIndex === activeIndex;
+        button.dataset.active = String(isActive);
+        button.setAttribute('aria-pressed', String(isActive));
+      });
+
+      prevButton.toggleAttribute('disabled', activeIndex === 0);
+      nextButton.toggleAttribute('disabled', activeIndex === slides.length - 1);
+    };
+
+    dots.innerHTML = slides
+      .map(
+        (_, index) => `
+          <button
+            type="button"
+            class="product-gallery__dot"
+            aria-label="Go to image ${index + 1}"
+            aria-pressed="${index === 0}"
+            data-active="${index === 0}"
+          ></button>
+        `,
+      )
+      .join('');
+
+    const dotButtons = Array.from(dots.querySelectorAll('button'));
+
+    const scrollToIndex = (index) => {
+      const target = slides[Math.max(0, Math.min(index, slides.length - 1))];
+      target?.scrollIntoView({ behavior: 'smooth', inline: 'start', block: 'nearest' });
+      setActive(index);
+    };
+
+    const intersectionObserver = new IntersectionObserver(
+      (entries) => {
+        const visibleEntry = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+        if (!visibleEntry) {
+          return;
+        }
+
+        const index = slides.indexOf(visibleEntry.target);
+        if (index !== -1) {
+          setActive(index);
+        }
+      },
+      {
+        root: track,
+        threshold: [0.6, 0.8],
+      },
+    );
+
+    slides.forEach((slide) => intersectionObserver.observe(slide));
+
+    prevButton.addEventListener('click', () => scrollToIndex(activeIndex - 1));
+    nextButton.addEventListener('click', () => scrollToIndex(activeIndex + 1));
+
+    dotButtons.forEach((button, index) => {
+      button.addEventListener('click', () => scrollToIndex(index));
+    });
+
+    setActive(0);
+  });
+</script>
