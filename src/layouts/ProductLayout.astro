@@ -1,5 +1,5 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
+import BaseLayout from './BaseLayout.astro';
 
 type Highlight = {
   label: string;
@@ -11,6 +11,21 @@ type GalleryItem = {
   alt: string;
 };
 
+// Markdown files that use `layout:` pass their frontmatter nested under
+// `Astro.props.frontmatter`, not as top-level props.
+const { frontmatter } = Astro.props as {
+  frontmatter: {
+    title: string;
+    description?: string;
+    productName: string;
+    summary: string;
+    heroImage?: string;
+    heroAlt?: string;
+    highlights?: Highlight[];
+    gallery?: GalleryItem[];
+  };
+};
+
 const {
   title,
   description,
@@ -20,16 +35,7 @@ const {
   heroAlt = `${productName} hero image`,
   highlights = [],
   gallery = [],
-} = Astro.props as {
-  title: string;
-  description?: string;
-  productName: string;
-  summary: string;
-  heroImage?: string;
-  heroAlt?: string;
-  highlights?: Highlight[];
-  gallery?: GalleryItem[];
-};
+} = frontmatter;
 ---
 
 <BaseLayout title={title} description={description}>
@@ -39,7 +45,6 @@ const {
       <figure class="product-hero__media">
         <img class="product-hero__image" src={heroImage} alt={heroAlt} />
       </figure>
-      <h1>{heroImage}</h1>
 
       <div class="product-hero__overlay" aria-hidden="true"></div>
 
@@ -69,7 +74,6 @@ const {
         <section class="product-gallery" aria-label={`${productName} gallery`} data-product-gallery>
           <div class="product-gallery__header">
             <h2 class="product-gallery__title">Gallery</h2>
-            <p class="product-gallery__note">Swipe on mobile, use the arrows on larger screens.</p>
           </div>
 
           <div class="product-gallery__viewport">

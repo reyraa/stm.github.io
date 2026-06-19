@@ -1,19 +1,19 @@
 ---
-layout: ./product.astro
+layout: ../../layouts/ProductLayout.astro
 title: Fruit Syrups | STM Group
 description: STM Group fruit syrups page with product range, applications, and gallery sections.
 productName: Fruit Syrups
 summary: Versatile fruit syrups for beverage, food service, and industrial customers who value flavor, consistency, and dependable supply.
-heroImage: /images/placeholder.svg
+heroImage: /images/products/fruit-syrups/syrups-hero.jpg
 heroAlt: Fruit syrups product presentation image
 gallery:
-  - src: /images/placeholder.svg
+  - src: /images/products/fruit-syrups/syrups-hero.jpg
     alt: Fruit syrups product gallery image 1
-  - src: /images/placeholder.svg
+  - src: /images/products/fruit-syrups/syrups-hero.jpg
     alt: Fruit syrups product gallery image 2
-  - src: /images/placeholder.svg
+  - src: /images/products/fruit-syrups/syrups-hero.jpg
     alt: Fruit syrups product gallery image 3
-  - src: /images/placeholder.svg
+  - src: /images/products/fruit-syrups/syrups-hero.jpg
     alt: Fruit syrups product gallery image 4
 highlights:
   - label: Range

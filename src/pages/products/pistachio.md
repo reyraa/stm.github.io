@@ -1,10 +1,10 @@
 ---
-layout: ./product.astro
+layout: ../../layouts/ProductLayout.astro
 title: Pistachio | STM Group
 description: STM Group pistachio page with sourcing, quality, and gallery sections.
 productName: Pistachio
 summary: Carefully selected pistachios presented with sourcing context, quality notes, and export-ready handling.
-heroImage: "/images/products/pistachio/pistachio-hero.jpg"
+heroImage: /images/products/pistachio/pistachio-hero.jpg
 heroAlt: Pistachio product presentation image
 gallery:
   - src: /images/products/pistachio/pistachio-hero.jpg

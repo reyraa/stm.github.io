@@ -1,19 +1,19 @@
 ---
-layout: ./product.astro
+layout: ../../layouts/ProductLayout.astro
 title: Dates | STM Group
 description: STM Group dates page with sourcing, quality, and shipment sections.
 productName: Dates
 summary: Premium date sourcing, grading, and export support for buyers who need dependable supply and careful handling.
-heroImage: /images/placeholder.svg
+heroImage: /images/products/dates/dates-hero.jpg
 heroAlt: Dates product presentation image
 gallery:
-  - src: /images/placeholder.svg
+  - src: /images/products/dates/dates-hero.jpg
     alt: Dates product gallery image 1
-  - src: /images/placeholder.svg
+  - src: /images/products/dates/dates-hero.jpg
     alt: Dates product gallery image 2
-  - src: /images/placeholder.svg
+  - src: /images/products/dates/dates-hero.jpg
     alt: Dates product gallery image 3
-  - src: /images/placeholder.svg
+  - src: /images/products/dates/dates-hero.jpg
     alt: Dates product gallery image 4
 highlights:
   - label: Focus

@@ -1,19 +1,19 @@
 ---
-layout: ./product.astro
+layout: ../../layouts/ProductLayout.astro
 title: Tobacco | STM Group
 description: STM Group tobacco page with handling, shipment, and presentation sections.
 productName: Tobacco
 summary: Structured tobacco trade content with room for sourcing notes, export handling, and product photography.
-heroImage: /images/placeholder.svg
+heroImage: /images/products/tobacco/tobacco-hero.jpg
 heroAlt: Tobacco product presentation image
 gallery:
-  - src: /images/placeholder.svg
+  - src: /images/products/tobacco/tobacco-hero.jpg
     alt: Tobacco product gallery image 1
-  - src: /images/placeholder.svg
+  - src: /images/products/tobacco/tobacco-hero.jpg
     alt: Tobacco product gallery image 2
-  - src: /images/placeholder.svg
+  - src: /images/products/tobacco/tobacco-hero.jpg
     alt: Tobacco product gallery image 3
-  - src: /images/placeholder.svg
+  - src: /images/products/tobacco/tobacco-hero.jpg
     alt: Tobacco product gallery image 4
 highlights:
   - label: Handling
