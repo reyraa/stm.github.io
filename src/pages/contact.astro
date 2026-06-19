@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/withBase';
 
 const teamMembers = [
   {
@@ -75,7 +76,7 @@ const offices = [
         {teamMembers.map((member) => (
           <article class="team-card">
             <figure class="team-photo">
-              <img src={member.image} alt={member.alt} />
+              <img src={withBase(member.image)} alt={member.alt} />
             </figure>
             <div class="team-card__text">
               <h3>{member.name}</h3>

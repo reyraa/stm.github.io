@@ -50,6 +50,6 @@ highlights:
     </p>
   </article>
   <figure class="content-image">
-    <img src="/images/placeholder.svg" alt="Tobacco shipping image" />
+    <img src="../../images/placeholder.svg" alt="Tobacco shipping image" />
   </figure>
 </section>

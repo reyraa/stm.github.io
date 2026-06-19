@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../lib/withBase';
 ---
 
 <BaseLayout
@@ -8,7 +9,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 >
   <div class="home-page">
     <section class="home-hero home-full-bleed" aria-label="STM Group introduction">
-      <img class="home-hero__image" src="/images/home/stm-group-home-bg.jpg" alt="STM Group" aria-hidden="true" />
+      <img class="home-hero__image" src={withBase('/images/home/stm-group-home-bg.jpg')} alt="STM Group" aria-hidden="true" />
       <div class="home-hero__overlay" aria-hidden="true"></div>
 
       <div class="home-hero__content">
@@ -33,7 +34,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         </div>
 
         <figure class="home-split__media">
-          <img src="/images/placeholder.svg" alt="STM Group product photography placeholder" />
+          <img src={withBase('/images/placeholder.svg')} alt="STM Group product photography placeholder" />
         </figure>
       </div>
     </section>
@@ -41,7 +42,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <section class="home-split home-split--reverse home-full-bleed">
       <div class="home-split__inner">
         <figure class="home-split__media">
-          <img src="/images/placeholder.svg" alt="STM Group sourcing photography placeholder" />
+          <img src={withBase('/images/placeholder.svg')} alt="STM Group sourcing photography placeholder" />
         </figure>
 
         <div class="home-split__text">

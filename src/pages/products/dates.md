@@ -60,6 +60,6 @@ highlights:
 
 <section class="section-grid">
   <figure class="content-image">
-    <img src="/images/placeholder.svg" alt="Dates shipment and handling image" />
+    <img src="../../images/placeholder.svg" alt="Dates shipment and handling image" />
   </figure>
 </section>

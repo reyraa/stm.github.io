@@ -1,5 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro';
+import { withBase } from '../lib/withBase';
 
 type Highlight = {
   label: string;
@@ -43,7 +44,7 @@ const {
     <section class="product-hero" aria-label={productName}>
       
       <figure class="product-hero__media">
-        <img class="product-hero__image" src={heroImage} alt={heroAlt} />
+        <img class="product-hero__image" src={heroImage ? withBase(heroImage) : heroImage} alt={heroAlt} />
       </figure>
 
       <div class="product-hero__overlay" aria-hidden="true"></div>
@@ -85,7 +86,7 @@ const {
               {gallery.map((item, index) => (
                 <figure class="product-gallery__slide" data-gallery-slide>
                   <div class="product-gallery__frame">
-                    <img src={item.src} alt={item.alt} loading={index > 0 ? 'lazy' : 'eager'} />
+                    <img src={withBase(item.src)} alt={item.alt} loading={index > 0 ? 'lazy' : 'eager'} />
                   </div>
                 </figure>
               ))}
