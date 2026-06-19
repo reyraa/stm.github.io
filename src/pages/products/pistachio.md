@@ -27,21 +27,21 @@ highlights:
 <section class="section-grid">
   <article class="info-card">
     <h2 class="section-heading">Quality Standards</h2>
-    <p>
+    <p class="section-content">
       We focus on grading, sizing, and defect control so buyers can quickly understand how the product is selected.
       A future update can list the exact specs, pack formats, or inspection criteria for each batch.
     </p>
   </article>
   <article class="info-card">
     <h2 class="section-heading">History</h2>
-    <p>
+    <p class="section-content">
       Our work in this field comes from long-term commercial relationships and practical knowledge of how to present agricultural products for export.
       That background helps us speak clearly about product suitability and buyer expectations.
     </p>
   </article>
   <article class="info-card">
     <h2 class="section-heading">Shipment Process</h2>
-    <p>
+    <p class="section-content">
       Depending on the destination, pistachios can be prepared for container shipment or other export arrangements.
       We can show the loading chain, warehouse environment, or transport photos when a specific product page needs more proof of handling.
     </p>

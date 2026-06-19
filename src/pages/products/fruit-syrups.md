@@ -27,21 +27,21 @@ highlights:
 <section class="section-grid">
   <article class="info-card">
     <h2 class="section-heading">Product Range</h2>
-    <p>
+    <p class="section-content">
       The template can hold several syrups within the same family, making it easy to show flavors, bottle styles, and packaging options.
       That keeps the page useful for both retail and trade inquiries.
     </p>
   </article>
   <article class="info-card">
     <h2 class="section-heading">Applications</h2>
-    <p>
+    <p class="section-content">
       Buyers often want a quick explanation of how the product is used in drinks, desserts, and food manufacturing.
       This section is ideal for short, commercial copy that still feels polished.
     </p>
   </article>
   <article class="info-card">
     <h2 class="section-heading">Shipment Process</h2>
-    <p>
+    <p class="section-content">
       Because syrup products tend to move through structured packing and dispatch steps, we can dedicate space here to carton preparation,
       pallet loading, and export handling. If the product needs it, this section can also show the warehouse or loading sequence.
     </p>
